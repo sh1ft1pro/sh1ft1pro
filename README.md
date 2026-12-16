@@ -1,4 +1,7 @@
-## Hi there 👋
+[![Typing SVG](https://demolab.com)](https://git.io)
+
+[![Top Langs](https://vercel.app)](https://github.com)
+
 
 <!--
 **sh1ft1pro/sh1ft1pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
